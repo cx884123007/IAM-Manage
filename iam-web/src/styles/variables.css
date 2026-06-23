@@ -1,0 +1,97 @@
+/* ============================
+   IAM Manage - 设计令牌
+   参考 ArcoDesign 色彩体系
+   ============================ */
+
+:root {
+  /* --- 主色系 --- */
+  --color-primary: #165DFF;
+  --color-primary-light: #4080FF;
+  --color-primary-lighter: #94BFFF;
+  --color-primary-bg: #E8F3FF;
+  --color-primary-hover: #0E42D2;
+
+  /* --- 功能色 --- */
+  --color-success: #00B42A;
+  --color-success-bg: #E8FFEA;
+  --color-warning: #FF7D00;
+  --color-warning-bg: #FFF7E8;
+  --color-danger: #F53F3F;
+  --color-danger-bg: #FFECE8;
+  --color-info: #165DFF;
+  --color-info-bg: #E8F3FF;
+
+  /* --- 中性色 --- */
+  --color-text-primary: #1D2129;
+  --color-text-regular: #4E5969;
+  --color-text-secondary: #86909C;
+  --color-text-placeholder: #C9CDD4;
+  --color-text-disabled: #C9CDD4;
+
+  --color-border: #E5E6EB;
+  --color-border-light: #F2F3F5;
+  --color-border-dark: #C9CDD4;
+
+  --color-bg-white: #FFFFFF;
+  --color-bg-page: #F2F3F5;
+  --color-bg-hover: #F7F8FA;
+  --color-bg-active: #E8F3FF;
+
+  --color-fill-1: #F7F8FA;
+  --color-fill-2: #F2F3F5;
+  --color-fill-3: #E5E6EB;
+
+  /* --- 间距 --- */
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 32px;
+
+  /* --- 圆角 --- */
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-xl: 12px;
+
+  /* --- 阴影 --- */
+  --shadow-sm: 0 1px 2px rgba(0,0,0,0.06);
+  --shadow-md: 0 4px 12px rgba(0,0,0,0.08);
+  --shadow-lg: 0 8px 24px rgba(0,0,0,0.10);
+  --shadow-xl: 0 12px 40px rgba(0,0,0,0.12);
+
+  /* --- 过渡 --- */
+  --transition-fast: 0.15s ease;
+  --transition-normal: 0.25s ease;
+  --transition-slow: 0.35s ease;
+
+  /* --- 字号 --- */
+  --font-size-xs: 12px;
+  --font-size-sm: 13px;
+  --font-size-base: 14px;
+  --font-size-md: 16px;
+  --font-size-lg: 18px;
+  --font-size-xl: 20px;
+  --font-size-2xl: 24px;
+
+  /* --- 布局 --- */
+  --sidebar-width: 232px;
+  --sidebar-collapsed-width: 64px;
+  --header-height: 64px;
+  --tags-height: 40px;
+
+  /* --- Element Plus 变量覆盖 --- */
+  --el-color-primary: var(--color-primary);
+  --el-color-primary-light-3: var(--color-primary-light);
+  --el-color-primary-light-5: var(--color-primary-lighter);
+  --el-color-primary-light-9: var(--color-primary-bg);
+  --el-border-radius-base: var(--radius-sm);
+  --el-font-size-base: var(--font-size-base);
+}
+
+/* --- 响应式断点 --- */
+@media (max-width: 1199px) {
+  :root {
+    --sidebar-width: 200px;
+  }
+}
